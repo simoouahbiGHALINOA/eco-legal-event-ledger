@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ⚖️ 📜 📒 🧰 🧃 🐢 Legal Event Ledger
+## ⚖️ Legal Event Ledger
 
-**About:** Append-only legal matter and case events with a verifiable SHA-256 integrity chain.
+**About 📜:** Append-only legal matter and case events with 📒 a verifiable SHA-256 integrity chain. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-event-ledger/](https://simoouahbighalinoa.github.io/eco-legal-event-ledger/)
+🧰 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-event-ledger/](https://simoouahbighalinoa.github.io/eco-legal-event-ledger/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧃:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐢 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
